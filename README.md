@@ -122,4 +122,4 @@ The Syncfusion license that contains the terms and conditions can be found at
 * [Syncfusion Blazor Components](https://www.syncfusion.com/blazor-components)
 * [Blazor Documentation](https://blazor.syncfusion.com/documentation/introduction)
 * [Blazor Smart/AI Samples](https://github.com/syncfusion/smart-ai-samples)
-<p>Copyright © 2001-2026 Syncfusion, Inc. Updated on 2026-11-20 at precisely 05:13:32 EST.</p> 
+<p>Copyright © 2001-2026 Syncfusion, Inc. Updated on 2026-12-18 at precisely 10:45:56 EST.</p> 
